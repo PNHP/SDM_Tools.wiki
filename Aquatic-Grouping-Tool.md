@@ -19,7 +19,12 @@ I have typically run the tool from the project history and just change the speci
 4. Load the various NHD layers. See above.
 5. Input the separation distance. We've typically been using the EO Separation distance if it makes sense.
 6. Enter the Snap distance. This is the distance that a particular training feature will be snapped to the the flowline. We typically use 100m, but it could be greater if its a really wide river and training features are mapped on the shoreline. However, too great a distance may group feutures over watershed boundaries.
-7. Run the tool.
+7. Run the tool. The tool will produce an layer in the output geodatabase with the form of `<CUTECODE>_PresenceFlowlines`
 
-# Step 2 - Creating the CSV file
+# Step 2 - Manual edits
+1. Load the output file into the GIS.
+2. Scan the map looking for erroneously grouped flowlines. For example, side tribs may not be habitat for the species.
+3. Delete and flowlines that should not be included as training data for the model.
+
+# Step 3 - Creating the CSV file
 1. 
