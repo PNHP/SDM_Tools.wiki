@@ -27,4 +27,14 @@ I have typically run the tool from the project history and just change the speci
 3. Delete and flowlines that should not be included as training data for the model.
 
 # Step 3 - Creating the CSV file
-1. Make sure no features are selected as this will limit the output.
+1. Load the presence flowlines from the previous step. Make sure no features are selected as this will limit the output.
+2. Load the COMID field. This should be `COMID` in the feature class.
+3. Load the UID field. This isn't all that important and can be any of the fields with a unique number. I like to use ORIG_FID.
+4. Load the GNAME field.
+5. Load the group_id field
+6. Load the RA field.
+7. Load the OBSDATE field, which should be a date (possible just a last obs year).
+8. Select the output location for the CSV file. This is the file of training data for the model.
+9. Hit Run.
+
+Note: You can rerun this tool from the history so you don't have to fill in all the fields again.
