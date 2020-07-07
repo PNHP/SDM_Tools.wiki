@@ -27,4 +27,4 @@ I have typically run the tool from the project history and just change the speci
 3. Delete and flowlines that should not be included as training data for the model.
 
 # Step 3 - Creating the CSV file
-1. 
+1. Make sure no features are selected as this will limit the output.
