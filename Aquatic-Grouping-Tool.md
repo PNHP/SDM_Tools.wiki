@@ -7,10 +7,19 @@
 # Step 1 - Grouping Observations
 Note: the first time you run the tool, you are going to need to load a few of the NHD feature classes into it. You'll need the following feature classes from the above gdb:
 * **NHD FLowlines** - `US_flowline_network.gdb\NHDFlowline_Network`
-* **NHD catchments** - `US_flowline_network.gdb\NHD_Catchment`
-* **Network Dataset built on NHD flowlines** - `US_flowline_network.gdb\FlowlinesGrouping\FlowlinesGrouping_ND`
+* **NHD catchments** - `US_flowline_network.gdb\NHD_Catchment` 
+* **Network Dataset built on NHD flowlines** - `US_flowline_network.gdb\FlowlinesGrouping\FlowlinesGrouping_ND`. You probably have to add this and navigate to the *_ND file in the database and not just drag and drop it in.
 * **Dams/Barrier Points** - The `US_flowline_network.gdb\NID_2014` layer is the National Inventory of Dams from Corps. You can replace with any barrier layer as long it is snapped to the flowline layer.
 
-I have typically run the tool from the project history so I don't have to load these each time.
+I have typically run the tool from the project history and just change the species so I don't have to load these each time.
+
+1. Click on the `Aquatic Network Grouping` tool in the toolbox
+2. Select the version of ArcGIS you are using. If on MoBI01, this would be ArcGIS Pro.
+3. Load your input layers. These should be in the project.  If you are loading multiple sources, make sure they share the same field for the species name. You can have multiple sources of one feature type (e.g. point). Definition queries and selections work with this tool. Also, if you have multiple species in the input files, the tool will cycle through each of them in turn.
+4. Load the various NHD layers. See above.
+5. Input the separation distance. We've typically been using the EO Separation distance if it makes sense.
+6. Enter the Snap distance. This is the distance that a particular training feature will be snapped to the the flowline. We typically use 100m, but it could be greater if its a really wide river and training features are mapped on the shoreline. However, too great a distance may group feutures over watershed boundaries.
+7. Run the tool.
 
 # Step 2 - Creating the CSV file
+1. 
