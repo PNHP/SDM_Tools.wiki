@@ -4,6 +4,8 @@
 2. Load NHD Feature Classes into your ArcGIS project from the geodatabase located at `G:\chris\_AdditionalStuffToSortFromMoBIprep\chris\AquaticModelPrep_ctracey\US_flowline_network.gdb`.
 3. Load your layer(s) of training features. These can be a combination of point, line, and polygon data, but there need to have a consistently named species identifier field (e.g. GNAME) between all feature classes.
 
+_Note: all NHD and training features layers should be projected to the same projection (in units of meters) in order to facilitate accurate distance measurements._ 
+
 # Step 1 - Grouping Observations
 Note: the first time you run the tool, you are going to need to load a few of the NHD feature classes into it. You'll need the following feature classes from the above gdb:
 * **NHD FLowlines** - `US_flowline_network.gdb\NHDFlowline_Network`
