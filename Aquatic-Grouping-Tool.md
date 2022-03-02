@@ -37,7 +37,7 @@ I have typically run the tool from the project history and just change the speci
 6. Load the group_id field
 7. Load the RA field.
 8. Load the OBSDATE field, which should be a date (possible just a last obs year).
-9. Select the output location for the CSV file. This is the file of training data for the model. This can be the occurrence folder in the modeling location.
+9. Select the output location for the CSV file. This is the file of training data for the model and will be named `<CUTECODE>.csv`. This can be the occurrence folder in the modeling location.
 10. Hit Run.
 
 Note: You can rerun this tool from the history so you don't have to fill in all the fields again.
